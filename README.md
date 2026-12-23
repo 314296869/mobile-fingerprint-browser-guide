@@ -19,10 +19,10 @@
 
 1. [01. 手机上怎么同时登录多个店铺与自媒体账号？Android / iOS / 鸿蒙多开防串号实操指南](docs/01-android-ios-harmonyos-multi-account-setup.md)
 2. [02. 手机指纹浏览器 vs 云手机 vs 备用机：成本、流畅度与防关联边界实测对比](docs/02-mobile-fingerprint-browser-vs-cloud-phone-and-spare-phone.md)
+3. [03. 手机端怎么给每个浏览环境单独配代理？SOCKS5 / HTTP 字段拆填与防走直连检查清单](docs/03-mobile-single-env-proxy-and-direct-leak-checklist.md)
 
 ## 后续更新方向
 
-- 手机端怎么给每个浏览环境单独配代理？SOCKS5 / HTTP 字段拆填与防走直连检查清单
 - 外出用手机处理售后、回公司用电脑继续运营：跨端云同步与 Cookie 迁移注意事项
 - 手机端多账号切换防发错：环境命名、分组筛选与「当前运行环境」核对习惯
 - 团队多人轮班用手机盯售后：仅共享环境配置与本地登录态留存实操
