@@ -21,12 +21,13 @@
 2. [02. 手机指纹浏览器 vs 云手机 vs 备用机：成本、流畅度与防关联边界实测对比](docs/02-mobile-fingerprint-browser-vs-cloud-phone-and-spare-phone.md)
 3. [03. 手机端怎么给每个浏览环境单独配代理？SOCKS5 / HTTP 字段拆填与防走直连检查清单](docs/03-mobile-single-env-proxy-and-direct-leak-checklist.md)
 4. [04. 外出用手机处理售后、回公司用电脑继续运营：跨端云同步与 Cookie 迁移实操指南](docs/04-mobile-to-desktop-cloud-sync-and-cookie-migration-guide.md)
+5. [05. 手机端多账号切换防发错：环境命名、分组筛选与「• 当前」运行环境核对习惯](docs/05-mobile-multi-account-anti-mixup-naming-and-grouping.md)
 
 ## 后续更新方向
 
-- 手机端多账号切换防发错：环境命名、分组筛选与「当前运行环境」核对习惯
 - 团队多人轮班用手机盯售后：仅共享环境配置与本地登录态留存实操
 - 手机端清理缓存总把账号退登？站点权限、密码保存与浏览数据清理边界
+- 手机端多账号指纹检测自查：分辨率、语言时区与出口 IP 一致性核对要点
 
 ---
 
