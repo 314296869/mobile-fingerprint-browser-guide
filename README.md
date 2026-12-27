@@ -23,12 +23,13 @@
 4. [04. 外出用手机处理售后、回公司用电脑继续运营：跨端云同步与 Cookie 迁移实操指南](docs/04-mobile-to-desktop-cloud-sync-and-cookie-migration-guide.md)
 5. [05. 手机端多账号切换防发错：环境命名、分组筛选与「• 当前」运行环境核对习惯](docs/05-mobile-multi-account-anti-mixup-naming-and-grouping.md)
 6. [06. 团队多人轮班用手机盯售后：仅共享环境配置与本地登录态留存实操](docs/06-mobile-team-shift-support-shared-config-and-local-cookies.md)
+7. [07. 手机端清理缓存总把账号退登？站点权限、密码保存与浏览数据清理边界](docs/07-mobile-cache-cleanup-permissions-passwords-and-login-state.md)
 
 ## 后续更新方向
 
-- 手机端清理缓存总把账号退登？站点权限、密码保存与浏览数据清理边界
 - 手机端多账号指纹检测自查：分辨率、语言时区与出口 IP 一致性核对要点
 - 手机端网页自动化与常用快捷脚本：多账号日常巡检怎么省去重复点击
+- 手机端渠道下载与权限准备：Android / iOS / 鸿蒙真机安装与系统设置核对清单
 
 ---
 
