@@ -25,6 +25,10 @@
 6. [06. 团队多人轮班用手机盯售后：仅共享环境配置与本地登录态留存实操](docs/06-mobile-team-shift-support-shared-config-and-local-cookies.md)
 7. [07. 手机端清理缓存总把账号退登？站点权限、密码保存与浏览数据清理边界](docs/07-mobile-cache-cleanup-permissions-passwords-and-login-state.md)
 
+## 专题子仓入口
+
+- **[314296869/harmonyos-android-ios-multi-account](https://github.com/314296869/harmonyos-android-ios-multi-account)**：聚焦 **Android / iOS / 鸿蒙（HarmonyOS）三端多账号隔离与同账号跨端同步** 的首日完整配置实战与云同步边界说明（含三端设备身份匹配、单环境代理填写及登录前 60 秒自检清单）。
+
 ## 后续更新方向
 
 - 手机端多账号指纹检测自查：分辨率、语言时区与出口 IP 一致性核对要点
