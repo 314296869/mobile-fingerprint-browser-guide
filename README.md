@@ -25,16 +25,17 @@
 6. [06. 团队多人轮班用手机盯售后：仅共享环境配置与本地登录态留存实操](docs/06-mobile-team-shift-support-shared-config-and-local-cookies.md)
 7. [07. 手机端清理缓存总把账号退登？站点权限、密码保存与浏览数据清理边界](docs/07-mobile-cache-cleanup-permissions-passwords-and-login-state.md)
 8. [08. 手机端多账号指纹检测自查：Android / iOS / 鸿蒙真机分辨率、语言时区与出口 IP 一致性核对指南](docs/08-mobile-fingerprint-self-check-resolution-timezone-and-exit-ip.md)
+9. [09. 手机端多账号高效直达与跨端接力实战：书签同步、「快速打开网址」、下载隔离与电脑协同规范](docs/09-mobile-bookmarks-quick-open-and-cross-device-relay-workflow.md)
 
 ## 专题子仓入口
 
-- **[314296869/harmonyos-android-ios-multi-account](https://github.com/314296869/harmonyos-android-ios-multi-account)**：聚焦 **Android / iOS / 鸿蒙（HarmonyOS）三端多账号隔离与同账号跨端同步** 的首日完整配置实战与云同步边界说明（含三端设备身份匹配、单环境代理填写及登录前 60 秒自检清单）。
+- **[314296869/harmonyos-android-ios-multi-account](https://github.com/314296869/harmonyos-android-ios-multi-account)**：聚焦 **Android / iOS / 鸿蒙（HarmonyOS）三端多账号隔离与同账号跨端同步** 的首日完整配置实战、云同步边界说明与手机端用户脚本/快捷巡检（含三端设备身份匹配、单环境代理填写及登录前 60 秒自检清单）。
 
 ## 后续更新方向
 
-- 手机端网页自动化与常用快捷脚本：多账号日常巡检怎么省去重复点击
 - 手机端渠道下载与权限准备：Android / iOS / 鸿蒙真机安装与系统设置核对清单
-- 外出移动场景下手机与电脑端书签文件夹整理与「快速打开网址」一键直达实战
+- 手机端团队交接与离职回收实操：共享环境移出、重置代理账密与本地 Cookie 清理顺序
+- 外勤移动场景与桌面端高敏资产分层：默认环境、无痕环境与「加密环境」组合用法
 
 ---
 
