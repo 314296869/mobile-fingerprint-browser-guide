@@ -26,6 +26,7 @@
 7. [07. 手机端清理缓存总把账号退登？站点权限、密码保存与浏览数据清理边界](docs/07-mobile-cache-cleanup-permissions-passwords-and-login-state.md)
 8. [08. 手机端多账号指纹检测自查：Android / iOS / 鸿蒙真机分辨率、语言时区与出口 IP 一致性核对指南](docs/08-mobile-fingerprint-self-check-resolution-timezone-and-exit-ip.md)
 9. [09. 手机端多账号高效直达与跨端接力实战：书签同步、「快速打开网址」、下载隔离与电脑协同规范](docs/09-mobile-bookmarks-quick-open-and-cross-device-relay-workflow.md)
+10. [10. 手机端渠道下载与权限准备：Android / iOS / 鸿蒙真机安装、三端系统设置与多账号初始化核对清单](docs/10-mobile-channel-downloads-and-system-permissions-checklist.md)
 
 ## 专题子仓入口
 
@@ -33,9 +34,9 @@
 
 ## 后续更新方向
 
-- 手机端渠道下载与权限准备：Android / iOS / 鸿蒙真机安装与系统设置核对清单
 - 手机端团队交接与离职回收实操：共享环境移出、重置代理账密与本地 Cookie 清理顺序
 - 外勤移动场景与桌面端高敏资产分层：默认环境、无痕环境与「加密环境」组合用法
+- 手机指纹浏览器与云手机 / 实体备用机长期成本与并发实测专题扩展
 
 ---
 
